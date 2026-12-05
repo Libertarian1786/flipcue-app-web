@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="robots" content="noindex, nofollow">
+<title>FlipCue: Buy or Skip</title>
+<meta name="description" content="Scan an item before you buy it and see what it really sells for. Try it free for 7 days.">
+<link rel="canonical" href="https://flipcue.app/get/">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<meta name="theme-color" content="#faf7f1">
+<!-- 2026-12-04 (owner: "Can we setup a link that is set up propperly for flipcue?"): share/ad link page, built the way
+     drivedrill.app/descarga/ was fixed on 2026-12-01. Taps from Facebook/Instagram/TikTok open in the app's own browser,
+     which does not make Apple's jump into the App Store app by itself, so an automatic forward strands people there.
+     Inside those browsers this page IS the landing page with one big button (a real tap on a normal link).
+     Every other browser is sent straight on by script (no meta refresh: Meta's link checker treats that as an app link).
+     Not linked from any page, not in the sitemap, noindex. -->
+<script>
+(function () {
+  var inApp = /FBAN|FBAV|FBIOS|FB_IAB|FB4A|Instagram|Messenger|Threads|musical_ly|TikTok|Snapchat|Pinterest|LinkedInApp/i.test(navigator.userAgent || "");
+  if (!inApp) { location.replace("https://apps.apple.com/us/app/id6813861780"); }
+})();
+</script>
+<style>
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: #faf7f1; color: #14161f; font: 17px/1.4 -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { -webkit-tap-highlight-color: transparent; }
+  main { max-width: 27rem; margin: 0 auto; padding: 18px 18px calc(104px + env(safe-area-inset-bottom)); }
+  .app { display: grid; grid-template-columns: 76px 1fr; gap: 14px; align-items: center; text-decoration: none; color: inherit; }
+  .app img { width: 76px; height: 76px; border-radius: 18px; box-shadow: 0 4px 14px rgba(20, 22, 31, .18); }
+  h1 { margin: 0 0 4px; font-size: 1.32rem; line-height: 1.15; letter-spacing: -.01em; }
+  .sub { font-size: .95rem; font-weight: 600; color: #555a66; }
+  .btn { display: block; margin: 16px 0 6px; padding: 19px 16px; border-radius: 18px; text-align: center; text-decoration: none;
+         font-weight: 800; font-size: 1.22rem; color: #fff; background: linear-gradient(180deg, #a3711c, #74500f);
+         box-shadow: 0 8px 20px rgba(116, 80, 15, .32); }
+  .btn:active { transform: translateY(1px); }
+  .free { margin: 0; text-align: center; font-weight: 700; font-size: 1.02rem; }
+  .shots { display: flex; gap: 10px; margin: 18px -18px 0; padding: 0 18px 4px; overflow-x: auto; scroll-snap-type: x mandatory;
+           -webkit-overflow-scrolling: touch; text-decoration: none; }
+  .shots img { flex: 0 0 56%; width: 56%; height: auto; border-radius: 22px; border: 3px solid #14161f; background: #fff;
+               scroll-snap-align: start; }
+  ul { list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 10px; }
+  li { display: grid; grid-template-columns: 28px 1fr; gap: 10px; align-items: start; font-weight: 600; }
+  li::before { content: "$"; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%;
+               background: #8f6216; color: #fff; font-size: .95rem; font-weight: 800; }
+  .bar { position: fixed; left: 0; right: 0; bottom: 0; padding: 10px 18px calc(12px + env(safe-area-inset-bottom));
+         background: rgba(250, 247, 241, .96); border-top: 1px solid #e8e1d5; }
+  .bar .btn { max-width: 25rem; margin: 0 auto; }
+</style>
+</head>
+<body>
+<main>
+  <a class="app" href="https://apps.apple.com/us/app/id6813861780">
+    <img src="/img/apple-touch-icon.png" width="76" height="76" alt="">
+    <span>
+      <h1>FlipCue: Buy or Skip</h1>
+      <span class="sub">Resell scanner &middot; sold prices</span>
+    </span>
+  </a>
+
+  <a class="btn" href="https://apps.apple.com/us/app/id6813861780">Open in the App Store</a>
+  <p class="free">Try it free for 7 days</p>
+
+  <a class="shots" href="https://apps.apple.com/us/app/id6813861780" aria-label="Open in the App Store">
+    <img src="/img/shot-hero-540.webp" width="540" alt="FlipCue scanning an item">
+    <img src="/img/shot-verdict-540.webp" width="540" alt="FlipCue buy or skip result">
+    <img src="/img/shot-nets-most-540.webp" width="540" alt="Where the item nets the most">
+  </a>
+
+  <ul>
+    <li>Scan an item before you buy it</li>
+    <li>See what it really sold for, fees taken out</li>
+    <li>Get a clear Buy or Skip</li>
+  </ul>
+</main>
+<div class="bar"><a class="btn" href="https://apps.apple.com/us/app/id6813861780">Get FlipCue</a></div>
+</body>
+</html>
